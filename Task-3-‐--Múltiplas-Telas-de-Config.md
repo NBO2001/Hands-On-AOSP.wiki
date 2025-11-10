@@ -40,4 +40,7 @@ protected enum Stage {
 ## Cara responsavel pela troca de telas
  *  protected void updateStage(Stage stage)
 
+## Possivel Maquina de Estados das telas (abaixo)
+
+![Maquina de Estados (talvez)](https://github.com/user-attachments/assets/24c816d2-ef3d-4c14-a547-2706d12b65fd)
 
