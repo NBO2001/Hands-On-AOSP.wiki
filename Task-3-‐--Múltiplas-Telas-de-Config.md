@@ -38,6 +38,6 @@ protected enum Stage {
 ```
 
 ## Cara responsavel pela troca de telas
- * protected LockPatternView
+ *  protected void updateStage(Stage stage)
 
 
