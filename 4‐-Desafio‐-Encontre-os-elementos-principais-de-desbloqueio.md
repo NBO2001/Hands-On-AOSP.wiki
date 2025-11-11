@@ -1,6 +1,6 @@
 
 
-# Fluxo de Verificação do Padrão de Desbloqueio
+# Fluxo de Verificação do Padrão de Desbloqueio (Adriano Mourão)
 
 Este documento detalha como o padrão de desbloqueio desenhado pelo usuário é verificado no sistema, com base no arquivo `KeyguardPatternViewController.java`.
 
